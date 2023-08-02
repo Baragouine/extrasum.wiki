@@ -25,3 +25,7 @@ Cette application web se base sur une version améliorée de SummaRuNNer.
 * Il est possible de choisir les composantes qui constituent la probabilité de la phrase, les phrases sont choisies par ordre décroissant de leurs probabilités.
 
 La probabilité d'une phrase est la probabilité pour qu'elle fasse partie du résumé.
+
+# Prototypes
+
+![Prototypes](https://github.com/Baragouine/extrasum/blob/d6a8a3e76d65a8fa9a0075d1c61cacf172687ef1/docs/specifications/prototypes.PNG)
